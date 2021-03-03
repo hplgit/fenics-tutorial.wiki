@@ -1,2 +1,0 @@
-| [[https://github.com/MaxCan-Code/fenics-tutorial/wiki/docker-compose.yml]] |
-| [[https://github.com/MaxCan-Code/fenics-tutorial/wiki/Dockerfile]]         |
